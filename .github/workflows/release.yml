@@ -48,5 +48,15 @@ jobs:
         with:
           name: dist
           path: dist
-      - uses: pypa/gh-action-pypi-publish@release/v1
-        continue-on-error: true   # no trusted publisher configured yet: build still succeeds
+      - name: Publish via trusted publishing (OIDC)
+        id: oidc
+        uses: pypa/gh-action-pypi-publish@release/v1
+        continue-on-error: true
+        # No password: the action exchanges the OIDC token for a short-lived one.
+
+      - name: Publish via API token
+        if: steps.oidc.outcome == 'failure'
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          password: ${{ secrets.PYPI_API_TOKEN }}
+        continue-on-error: true
