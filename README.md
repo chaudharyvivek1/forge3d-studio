@@ -1,5 +1,7 @@
 # forge3d-studio
 
+**Docs site:** <https://chaudharyvivek1.github.io/forge3d-studio/> — every markdown file in this repository, rendered as a website (`docs/`).
+
 **The product surface around [forge3d](https://github.com/chaudharyvivek1/forge3d).**
 Accounts, a job queue, an asset library and shareable scene pages — on top of an
 engine that already generates and validates 3D models.

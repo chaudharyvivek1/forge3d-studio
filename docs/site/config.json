@@ -1,0 +1,11 @@
+{
+  "name": "forge3d-studio",
+  "tagline": "The product surface around forge3d.",
+  "description": "Magic-link accounts, a restart-safe job queue, credit-guarded paid generation, an asset library and one-file scene exports \u2014 on top of an engine that already generates and validates 3D models.",
+  "repo": "chaudharyvivek1/forge3d-studio",
+  "accent": "#4f8cff",
+  "language": "Python",
+  "license": "MIT",
+  "maxDepth": 2,
+  "maxPages": 40
+}
