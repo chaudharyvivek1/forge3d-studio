@@ -5,8 +5,8 @@ Accounts, a job queue, an asset library and shareable scene pages — on top of 
 engine that already generates and validates 3D models.
 
 ```bash
-pip install -e ".[dev]"
-forge3d-studio            # http://127.0.0.1:8000
+pip install forge3d-studio   # the engine ships as forge3d-mcp; import name stays forge3d
+forge3d-studio               # http://127.0.0.1:8000
 ```
 
 Sign in with any email (dev mode returns the token instead of sending it), pick a

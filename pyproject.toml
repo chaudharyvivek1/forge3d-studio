@@ -21,7 +21,7 @@ dependencies = [
   # The engine. Pinned to a minor series on purpose: studio calls its public
   # API, and an unpinned engine would let a generation change break the product
   # without a release here.
-  "forge3d>=0.6.5,<0.7",
+  "forge3d-mcp>=0.7.0,<0.8",
   "fastapi>=0.110",
   "uvicorn>=0.30",
   "pydantic>=2.6",
