@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.3] — 2026-12-26
+
+### Added
+
+- documentation site in `docs/` — every markdown page rendered to HTML and published
+  with GitHub Pages (`node docs/site/build.mjs`)
+
+### Changed
+
+- the release workflow falls back to a `PYPI_API_TOKEN` secret when PyPI trusted
+  publishing is not configured
+
 ## [0.2.2] — 2026-11-02
 
 ### Fixed — orphan recovery only ever saw the first 200 reservations
